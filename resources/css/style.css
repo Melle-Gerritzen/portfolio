@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("../../public/image/bliss-update-800x533.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    display: flex;
+    font-family: Verdana,sans-serif;
+}
+
+.tekstmij {
+    padding: 50px;
+    background: rgb(43 162 45 / 40%);
+    margin: auto;
+}
+.container {
+    display: grid;
+    flex-direction: column;
+    background-color: black;
+    width: 25%;
+    height: 100%;
+    color: white;
+    flex-shrink: 50;
+}
+.title-picture span {
+    border-radius: 50%;
+    border: 5px solid blue;
+    margin-top: 10px;
+}
+.picMelle {
+    border-radius: 50%;
+}
+.paragraph {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    color: white;
+}
+.title-about {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    width: 25%;
+    height: 100vh;
+    background-color: black;
+    color: white;
+}
+.text-me {
+    display: flex;
+    margin-bottom: auto;
+    color: black;
+    font-size: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.text-home {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: auto;
+    align-items: center;
+    justify-content: center;
+    width: 75vw;
+    height: 80vh;
+}
+.center-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+}
+.title-picture {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+nav a {
+    color: #fff;
+    display: flex;
+    margin-left: 30px;
+    padding: 12px;
+    align-items: center;
+}
+nav a img {
+    margin-right: 5px;
+}
+
+/* tablet */
+@media screen and (max-width: 994px) {
+    body {
+        display: block;
+    }
+    .container{
+        display: flex;
+        flex-direction: column;
+    }
+    .container{
+        width: 100%;
+        height: 600px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+    }
+}
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.language {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 20px;
+    padding: 10px;
+}
