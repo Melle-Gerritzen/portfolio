@@ -1,6 +1,8 @@
 # Created by https://www.toptal.com/developers/gitignore/api/macos,windows,phpstorm,laravel,visualstudiocode
 # Edit at https://www.toptal.com/developers/gitignore?templates=macos,windows,phpstorm,laravel,visualstudiocode
 
+package-lock.json
+
 ### Laravel ###
 /vendor/
 node_modules/
